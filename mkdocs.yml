@@ -88,6 +88,7 @@ nav:
     - Collision and camera: stages/collision.md
     - config.yaml: stages/config.md
     - Hazards and music: stages/hazards-music.md
+    - Extra files and items: stages/extra-files.md
   - Blender Tools:
     - blender-tools/index.md
     - Export a model: blender-tools/export.md

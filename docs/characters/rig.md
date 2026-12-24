@@ -1,4 +1,4 @@
-# Joints and hitboxes
+# Joints and hurtboxes
 
 ## Hurtboxes
 

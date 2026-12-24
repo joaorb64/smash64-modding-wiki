@@ -63,10 +63,10 @@ nav:
     - Setup and build: getting-started/setup.md
     - Folder layout: getting-started/folders.md
     - Testing: getting-started/testing.md
-  - Blender:
-    - blender/index.md
-    - Export a model: blender/export.md
-    - Write it back: blender/import.md
+  - Model Tools:
+    - model-tools/index.md
+    - Export a model: model-tools/export.md
+    - Write it back: model-tools/import.md
   - Legacy Tools:
     - legacy-tools/old-home/index.md
     - legacy-tools/getting-started/Tools.md

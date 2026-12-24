@@ -35,4 +35,4 @@ Later builds reuse a cache and are much faster.
 
 ## Smaller ROM
 
-The default is about 58 MB. Options go in `appender/build_options.yaml`, for example `no_dk_rap` or `no_opening_movie`.
+The default is about 58 MB. Options go in `build_options.yaml`, for example `no_dk_rap` or `no_opening_movie`.

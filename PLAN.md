@@ -1,13 +1,13 @@
 # Wiki rework plan
 
-Goal: the wiki teaches modding through smashremix-plus-extra (the appender) + `ssb64_model` + Blender,
+Goal: the wiki teaches modding through smashremix-plus-extra + `ssb64_model` + Blender,
 not GoldEditor (GE). Old pages move to a Legacy Tools tab, nothing is deleted.
 
 Conventions
 - Stage example: Dream Land. Character examples: Mario and Kirby.
 - Screenshots: real Blender (flatpak 5.3) / build output, stored next to each page.
 - Every page: what you need, steps, what you get in the game, common errors. No "TODO".
-- Source of truth for behaviour: appender/*_guide.md and scripts/ssb64_model/README.md
+- Source of truth for behaviour: the repo's *_guide.md files and scripts/ssb64_model/README.md
   (link to them for reference detail, don't copy them).
 
 ## Nav (new)
@@ -26,7 +26,7 @@ Conventions
 | # | Item | Content |
 |---|------|---------|
 | 0 | Infrastructure | mkdocs nav (Legacy Tools tab), move old pages to docs/Legacy/ with redirects, banner on each legacy page, screenshot recipe (Blender flatpak, headless or on-screen) |
-| 1 | Home + Getting started | What +Extra is, the appender, folder layout, requirements, first build, running in an emulator, `build_single_*` |
+| 1 | Home + Getting started | What +Extra is, folder layout, requirements, first build, running in an emulator, `build_single_*` |
 | 2 | Blender + ssb64_model setup | Install addon/panels, export a model from the ROM (Mario), the N64 panels, import back, "Write Game Files" |
 | 3 | Characters 1: new fighter from Mario | `new_character.py`, config.yaml tour, build, test |
 | 4 | Characters 2: model | Edit/replace model in Blender, polygon limits (keep the table), textures, transparent textures, materials, costumes, expressions |
@@ -63,3 +63,6 @@ ever lost; the rest is link cleanup).
 
 Each item = one session: draft, run the real commands, take screenshots, check `mkdocs build`
 for warnings, then commit.
+
+Rule: never say "appender" in the wiki. The public repo is smashremix-plus-extra (guides, scripts and
+build_options.yaml at its root); "appender/" only exists in the private smashremix-extra.

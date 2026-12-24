@@ -8,7 +8,8 @@ extra_stages/       one folder per stage
 extra_items/        items and assists
 extra_music/        songs
 extra_toggles/      menu toggles
-appender/           the build system and tools
+scripts/            tools (Blender model tools, converters)
+build_options.yaml  build settings
 ```
 
 ## A character
@@ -37,4 +38,4 @@ MyStage/
 
 Folders starting with `_` (like `_ExampleItem`) are templates and are not built.
 
-Full reference: the guides in `appender/` (`extra_characters_guide.md`, `extra_stages_guide.md`, `extra_items_guide.md`).
+Full reference: the guides in the repo root (`extra_characters_guide.md`, `extra_stages_guide.md`, `extra_items_guide.md`).

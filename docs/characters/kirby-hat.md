@@ -18,9 +18,9 @@ Export the character as usual. It also writes a second file, `OUT_MARIO/kirby_ha
 python3 scripts/ssb64_model/ssb64_model.py export extra_characters/MyMario OUT_MARIO
 ```
 
-Here is Mario's cap on Kirby, a simple red dome with a brim, modeled right in Blender:
+Here is Mario's cap on Kirby, as in the original game:
 
-![Kirby wearing a cap in Blender](kirby_hat.png)
+![Kirby wearing Mario's cap in Blender](kirby_hat.png)
 
 - The hat is an object named `part<N>_hi_j02` (and `_lo_` for low detail) in **Model parts**.
 - Kirby's body in it is only a reference. The game always uses the original body.
@@ -34,15 +34,13 @@ Use [Write Game Files](../blender-tools/import.md), or:
 python3 scripts/ssb64_model/ssb64_model.py import OUT_MARIO
 ```
 
-The hat goes into `kirby_hat/kirby_hat.bin` with the character's files. To see how the game will draw it:
+The hat goes into `kirby_hat/kirby_hat.bin` with the character's files.
+
+To preview how the game will draw it:
 
 ```
 python3 scripts/ssb64_model/kirby_hat.py preview extra_characters/MyMario/kirby_hat/kirby_hat.bin hat.png
 ```
-
-![Preview of the cap](kirby_hat_game.png)
-
-A new material with no texture becomes a flat color, like the cap's red.
 
 ## Variants can copy the hat
 

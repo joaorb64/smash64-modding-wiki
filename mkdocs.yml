@@ -98,6 +98,10 @@ nav:
     - New item: items/new-item.md
     - config.yaml: items/config.md
     - Behaviour: items/behaviour.md
+  - Music:
+    - music/index.md
+  - Reference:
+    - reference/index.md
   - Blender Tools:
     - blender-tools/index.md
     - Export a model: blender-tools/export.md

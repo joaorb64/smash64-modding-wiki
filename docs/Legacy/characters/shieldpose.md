@@ -1,3 +1,6 @@
+!!! warning "Legacy"
+    Written for GoldEditor-era tools. The current workflow is on the main tabs.
+
 # Shield Pose
 
 Shield pose requires some extra steps to make work correctly. It's not fun but also not impossible.

@@ -26,6 +26,24 @@ theme:
     view: material/eye
 plugins:
   - search
+  - redirects:
+      redirect_maps:
+        'Wiki/characters/addingexternalfiletocharacter.md': 'Legacy/characters/addingexternalfiletocharacter.md'
+        'Wiki/characters/animationexporting.md': 'Legacy/characters/animationexporting.md'
+        'Wiki/characters/animationflags.md': 'Legacy/characters/animationflags.md'
+        'Wiki/characters/animationimporting.md': 'Legacy/characters/animationimporting.md'
+        'Wiki/characters/characterRigModification.md': 'Legacy/characters/characterRigModification.md'
+        'Wiki/characters/gfx.md': 'Legacy/characters/gfx.md'
+        'Wiki/characters/modelimport.md': 'Legacy/characters/modelimport.md'
+        'Wiki/characters/shieldpose.md': 'Legacy/characters/shieldpose.md'
+        'Wiki/characters/transparenttextures.md': 'Legacy/characters/transparenttextures.md'
+        'Wiki/Getting Started/Tools.md': 'Legacy/getting-started/Tools.md'
+        'Wiki/index.md': 'Legacy/old-home/index.md'
+        'Wiki/software/blender.md': 'Legacy/software/blender.md'
+        'Wiki/stages/index.md': 'Legacy/stages/index.md'
+        'Wiki/stages/stageimport.md': 'Legacy/stages/stageimport.md'
+        'Wiki/testing/shieldpose.md': 'Legacy/testing/shieldpose.md'
+        'Wiki/testing/test.md': 'Legacy/testing/test.md'
   # - git-authors
   - git-committers:
       repository: joaorb64/smash64-modding-wiki

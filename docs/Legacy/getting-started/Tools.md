@@ -1,3 +1,6 @@
+!!! warning "Legacy"
+    Written for GoldEditor-era tools. The current workflow is on the main tabs.
+
 # Tools
 
 ## GoldEditor (GEditor)

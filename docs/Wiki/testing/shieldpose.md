@@ -1,3 +1,0 @@
-# Shield Pose
-
-Todo

@@ -1,3 +1,6 @@
+!!! warning "Legacy"
+    Written for GoldEditor-era tools. The current workflow is on the main tabs.
+
 # Animation Exporting
 
 Using GE you can export animations in the .bin and .fbx formats.

@@ -1,3 +1,6 @@
+!!! warning "Legacy"
+    Written for GoldEditor-era tools. The current workflow is on the main tabs.
+
 # Adding external files to characters
 
 A lot of times you can just replace files that are not being used anymore in the character's `main` file `reqlist`. So for a character based on Captain Falcon, you have pointers to Falcon Punch Graphic and Blue Falcon on his reqlist that can be replaced by the new file ID and will work.

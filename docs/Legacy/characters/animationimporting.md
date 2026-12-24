@@ -1,3 +1,6 @@
+!!! warning "Legacy"
+    Written for GoldEditor-era tools. The current workflow is on the main tabs.
+
 # Animation Importing
 
 The simplest way to import animations is by overwriting the base character's animation by yours for the target action. This makes it easier to get the correct animation flags and can help with animation sizes if you're trying to make something similar to vanilla 64.

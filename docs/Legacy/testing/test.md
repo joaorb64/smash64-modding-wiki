@@ -1,3 +1,6 @@
+!!! warning "Legacy"
+    Written for GoldEditor-era tools. The current workflow is on the main tabs.
+
 # Creating GFX based on Falcon Punch graphics
 
 Original Descriptor

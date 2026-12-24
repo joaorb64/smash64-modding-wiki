@@ -9,7 +9,7 @@ offsets:                       # REQUIRED. Written by the tools, leave them alon
 
 definitions:
   base_character: CAPTAIN      # REQUIRED: the fighter it is based on
-  variant_type: NA
+  variant_type: NA             # needed to appear in Remix 1P
 
 name: "Ryu"
 
@@ -36,7 +36,8 @@ data_screen: {...}             # see Bio
 | `name` | Optional | Name in the menus. Default: the folder name |
 | `num_costumes` | Optional | Costume count. Default: 8, so set it if you have fewer. The Blender import keeps it in sync |
 | `results` | Optional | Name on the results screen |
-| `singleplayer` | Optional | The three 1P stages |
+| `definitions.variant_type` | Optional | Set `NA` for a normal character. Needed for it to be an opponent in Remix 1P. Default `SPECIAL`: not in 1P |
+| `singleplayer` | Optional | The three Remix 1P stages. Only used with `variant_type: NA`. Default: Dream Land |
 | `attributes` | Optional | Jump height, gravity, speeds and so on. Default: the base fighter's |
 | `files` | Optional | Extra binary files, such as a projectile's hitbox and graphics |
 | `sounds` | Optional | Sound names, see [Sounds](sounds.md) |

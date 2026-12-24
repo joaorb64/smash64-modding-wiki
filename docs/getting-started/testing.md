@@ -3,7 +3,7 @@
 ## Emulators
 
 - **PC:** [RMG-K](https://github.com/Jay-Day/RMG-K/releases/latest) (also does online with rollback)
-- **Android:** Joey64. The ROM is over 64 MB, so check the emulator supports that.
+- **Android:** Joey64
 
 Load `ssb64asm_extra.z64`.
 

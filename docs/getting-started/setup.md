@@ -38,7 +38,7 @@ Set them in `build_options.yaml`, or pass the same name as a flag (`./build.sh -
 
 | Option | Effect |
 |---|---|
-| `compression` | Codec per file group: `none`, `lz4` (fast), `aplib` (smaller). The default fits in 64 MiB |
+| `compression` | Codec per file group: `none`, `lz4` (fast), `aplib` (smaller). The default fits in 64 MiB, which only matters on a real console |
 | `rgba16_clear_images` | 1P clear images at half the size (on by default) |
 | `half_clear_images` | Half-resolution clear images, blurrier but smaller |
 | `no_clear_images` | Blank clear images |

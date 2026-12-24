@@ -55,6 +55,8 @@ gfx:
 
 Assembly can use `GFX.<Name>.ID` directly.
 
+The original game's own effects, with previews, are listed on the [effect command table](../../legacy-tools/characters/gfx.md). Use its ids in a moveset to play them.
+
 ## Good to know
 
 - A character's effect textures load with the character. If another character or a stage spawns it, add `always_loaded: true`.

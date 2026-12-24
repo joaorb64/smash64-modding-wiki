@@ -3,7 +3,7 @@
 ## Emulators
 
 - **PC:** [RMG-K](https://github.com/Jay-Day/RMG-K/releases/latest) (also does online with rollback)
-- **Android:** Joey64
+- **Android:** [Joey64](https://github.com/JoeysRetroHandhelds/Joey64)
 
 Load `ssb64asm_extra.z64`.
 

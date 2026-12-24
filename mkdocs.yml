@@ -82,6 +82,7 @@ nav:
     - Add or remove parts: characters/add-remove.md
     - config.yaml: characters/config.md
     - Moveset files: characters/moveset.md
+    - Custom code: characters/code.md
     - Sounds: characters/sounds.md
     - Menu and HUD images: characters/menus-hud.md
     - Bio and data screen: characters/bio.md

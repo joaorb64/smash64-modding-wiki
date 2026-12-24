@@ -12,12 +12,12 @@ The files are written back into `extra_characters/MyMario`, the folder you expor
 
 ## Or from Blender: Write Game Files
 
-In the N64 tab, find **N64 Game Files** and click **Write Game Files**.
+In the N64 tab, open **N64 Game Files** and click **Write Game Files**.
 
 ![N64 Game Files panel](game_files_panel.png)
 
-When it finishes, the panel lists the files to copy into your character folder
-(`main.bin`, `character.bin`, animations...). **Open Folder** shows them.
+It saves the `.blend` and writes the files straight into the folder the model was exported from, then lists what changed.
+Untick **Write into...** to write to a separate folder instead and copy the files yourself.
 
 !!! note
     On first use, click **Install Tools** (it installs what Blender needs, once).

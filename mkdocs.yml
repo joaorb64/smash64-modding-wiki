@@ -63,6 +63,9 @@ nav:
     - Setup and build: getting-started/setup.md
     - Folder layout: getting-started/folders.md
     - Testing: getting-started/testing.md
+  - Characters:
+    - characters/index.md
+    - New character: characters/new-character.md
   - Model Tools:
     - model-tools/index.md
     - Export a model: model-tools/export.md

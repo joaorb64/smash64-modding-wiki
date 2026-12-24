@@ -32,6 +32,15 @@ The ROM is written to the repo root as `ssb64asm_extra.z64`.
 The first build takes a few minutes because it compresses and caches your files.
 Later builds only redo what changed, so they are much faster.
 
+## Made for console
+
++Extra has a lot more content than the original ROM, so it ships with:
+
+- **Compression.** Vanilla, Remix and extra files are re-compressed, which keeps the ROM at about 58 MB and fits a real cartridge.
+- **Deferred loading.** Stage and character previews load in the background on the select screens, so the cursor stays smooth even with slower decompression.
+
+Both are on by default.
+
 ## Build options
 
 Set them in `build_options.yaml`, or pass the same name as a flag (`./build.sh --no_dk_rap`).

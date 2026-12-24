@@ -1,0 +1,55 @@
+# New character
+
+Start from a copy of Mario, then change it step by step.
+
+## Create it
+
+```
+python3 scripts/ssb64_model/ssb64_model.py new MARIO extra_characters/MyMario --name "My Mario"
+```
+
+This makes `extra_characters/MyMario` with Mario's model, moves and animations:
+
+```
+MyMario/
+  config.yaml
+  main.bin
+  character.bin
+  main_reqlist.txt
+  main.asm
+```
+
+## config.yaml
+
+The file is short:
+
+```yaml
+definitions:
+  base_character: MARIO   # moves and animations come from this fighter
+  select_pose: 4
+
+name: "My Mario"
+num_costumes: 5
+```
+
+| Key | Meaning |
+|---|---|
+| `base_character` | The vanilla fighter this one copies |
+| `name` | Name shown in the menus |
+| `num_costumes` | How many costumes (see [Models](../model-tools/export.md)) |
+| `offsets`, `files` | Written by the tools. Leave them alone |
+
+## Build and play
+
+```
+./build.sh --single_character MyMario
+```
+
+Load `ssb64asm_extra.z64`. **My Mario** is on the character select screen and plays like Mario.
+
+!!! note
+    Portraits, name plate and series logo are generated for you. You can replace them later.
+
+## Next
+
+Change the look: [export the model](../model-tools/export.md), edit it, [write it back](../model-tools/import.md).

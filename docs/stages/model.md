@@ -1,3 +1,7 @@
+---
+description: "Edit a Smash 64 stage model in Blender: the four layers, joints and materials."
+---
+
 # Edit the stage
 
 The export shows the stage as **four layers**. Each is a collection of meshes (`L0_j03` is layer 0, joint 3) with one armature for all of them.

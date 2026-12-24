@@ -1,3 +1,7 @@
+---
+description: "What +Extra is: a build system on top of Smash Remix that adds your characters, stages, items and songs to a ROM."
+---
+
 # Getting started
 
 **+Extra** is a build system on top of [Smash Remix](https://github.com/JSsixtyfour/smashremix).

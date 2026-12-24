@@ -1,3 +1,7 @@
+---
+description: "Create a new Smash 64 item, using Banana Peel as the example, with its generated menu name images."
+---
+
 # New item
 
 We'll use **Banana Peel** as the example: a finished item that behaves like Ultimate's. A thrown peel hits weakly, and a fighter who was on the ground when it connected slips instead.

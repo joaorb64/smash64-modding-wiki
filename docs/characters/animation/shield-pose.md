@@ -1,3 +1,7 @@
+---
+description: "Edit how a Smash 64 character leans while shielding, with the shield pose in Blender."
+---
+
 # Shield pose
 
 How the body leans while shielding, depending on where the stick points.

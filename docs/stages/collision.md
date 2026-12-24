@@ -1,3 +1,7 @@
+---
+description: "Edit Smash 64 stage collision in Blender: groups, ledges, drop-through lines and the debug render."
+---
+
 # Collision and camera
 
 The export has **Collision** and **Stage objects** collections next to the model.

@@ -1,3 +1,7 @@
+---
+description: "Give your Smash 64 character a Kirby copy-ability hat: edit the hat model and set what Kirby gets."
+---
+
 # Kirby hat
 
 *Optional.* When Kirby inhales your character, he copies the power and wears a hat. The hat is a 3D model, edited like any other.

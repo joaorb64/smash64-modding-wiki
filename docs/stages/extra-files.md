@@ -1,3 +1,7 @@
+---
+description: "Load extra models, item data and sounds in a Smash 64 stage, with Suzaku Castle's signs as the example."
+---
+
 # Extra files and items
 
 A stage can carry more than its three main files: models, item data and sounds that `hazards.asm` loads and uses. We'll look at **Suzaku Castle**, whose two breakable signs are an extra model spawned as items.

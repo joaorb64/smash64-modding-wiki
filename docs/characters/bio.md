@@ -1,3 +1,7 @@
+---
+description: "Write the data screen bio, name and games for a Smash 64 character in config.yaml."
+---
+
 # Bio and data screen
 
 *Optional.* The data screen shows the character's name, a bio, the games they appear in, and their specials.

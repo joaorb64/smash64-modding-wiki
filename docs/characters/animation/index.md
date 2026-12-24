@@ -1,3 +1,7 @@
+---
+description: "Edit Smash 64 character animations in Blender: actions, flags, keys, export and import."
+---
+
 # Animations
 
 Every animation the fighter plays is a Blender action. [Export your character](../../blender-tools/export.md),

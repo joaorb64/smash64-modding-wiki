@@ -1,3 +1,7 @@
+---
+description: "Make a new Smash 64 character: model, textures, animations, moves, sounds, menus and Kirby hat, all in one folder."
+---
+
 # Characters
 
 New fighters are built on a vanilla one (Mario, Fox, Kirby...) and keep working in game the moment you build them. You then change what you need.

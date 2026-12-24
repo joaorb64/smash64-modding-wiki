@@ -1,3 +1,7 @@
+---
+description: "Smash 64 stage collision rules: lines, groups, vertex flags, welding and the open-edge freeze."
+---
+
 # Collision rules
 
 What the game expects from a stage's collision. The [Blender panel](../stages/collision.md) writes this for you. Read it when something behaves oddly.

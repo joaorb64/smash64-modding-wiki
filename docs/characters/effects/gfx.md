@@ -1,3 +1,7 @@
+---
+description: "Make Smash 64 particle effects (GFX) from PNG frames: emit scripts, events, colors and where to put them."
+---
+
 # Effects
 
 An effect (GFX) is a burst of particles. Each particle is a sprite with its own speed, lifetime, size and color.

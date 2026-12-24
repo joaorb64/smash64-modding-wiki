@@ -1,3 +1,7 @@
+---
+description: "Add sounds and voices to a Smash 64 character with .wav files and ids in config.yaml."
+---
+
 # Sounds
 
 *Optional.* Put `.wav` files in the character's `sounds/` folder. The build converts them to the game's format.

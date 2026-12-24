@@ -1,3 +1,7 @@
+---
+description: "Move scripts for a Smash 64 character: hitboxes, sounds, effects and timing, edited with the Moveset Editor."
+---
+
 # Moveset files
 
 *Optional.* A move is a `.bin` file in the character's `moveset/` folder: hitboxes, sounds, effects and timing for one action.

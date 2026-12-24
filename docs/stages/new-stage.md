@@ -1,3 +1,7 @@
+---
+description: "Create a new Smash 64 stage from Dream Land with ssb64_model new-stage and build it."
+---
+
 # New stage
 
 We'll make a stage from **Dream Land**.

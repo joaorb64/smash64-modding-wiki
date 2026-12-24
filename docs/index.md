@@ -1,3 +1,7 @@
+---
+description: "Make characters, stages and items for Smash 64 with Smash Remix +Extra and Blender. Put it in a folder, run the build, get a ROM."
+---
+
 # Smash 64 Modding Wiki
 
 Make characters, stages and items for Smash 64 with **Smash Remix +Extra** and Blender.

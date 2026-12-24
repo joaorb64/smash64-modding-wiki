@@ -1,3 +1,7 @@
+---
+description: "Folder layout of Smash 64 +Extra: where characters, stages, items and songs live, and the files inside each."
+---
+
 # Folder layout
 
 Everything you add is a folder with a `config.yaml`. Delete the folder and it's gone from the game.

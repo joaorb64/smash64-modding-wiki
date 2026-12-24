@@ -1,3 +1,7 @@
+---
+description: "Make a new Smash 64 stage from a vanilla one: model, collision, config, hazards and music."
+---
+
 # Stages
 
 New stages start as a copy of a vanilla stage, so they work in game as soon as you build them.

@@ -1,3 +1,7 @@
+---
+description: "Add new items to Smash 64 as standard items: model, stats, behaviour and generated name images."
+---
+
 # Items
 
 Extra items are added as **standard items**: no replacing anything.

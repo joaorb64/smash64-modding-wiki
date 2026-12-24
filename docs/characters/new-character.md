@@ -1,3 +1,7 @@
+---
+description: "Create a new Smash 64 character from a copy of Mario with ssb64_model and build it into a ROM."
+---
+
 # New character
 
 Start from a copy of Mario, then change it step by step.

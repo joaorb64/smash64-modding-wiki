@@ -1,3 +1,7 @@
+---
+description: "Edit the 1P mode VS screen poses of a Smash 64 character, for your fighter and for the opponent."
+---
+
 # VS screen poses
 
 The 1P mode VS screen shows your fighter posing next to the opponent's. Two poses are animations like any other:

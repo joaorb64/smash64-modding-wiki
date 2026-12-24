@@ -1,3 +1,7 @@
+---
+description: "Run your Smash 64 +Extra build in an emulator, build only one character or stage, and read the build logs."
+---
+
 # Testing
 
 ## Emulators

@@ -1,3 +1,7 @@
+---
+description: "Custom assembly for a Smash 64 character: give actions animations and movesets, replace action code, and use hooks."
+---
+
 # Custom code
 
 *Optional.* A character's `main.asm` is assembly, compiled with the build. Use it to give animations and moves to actions, add new actions, or run your own code. Characters that only reuse the original actions don't need to touch it.

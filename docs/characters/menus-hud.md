@@ -1,3 +1,7 @@
+---
+description: "Portraits, nameplates, stock icons and other menu and HUD images for a Smash 64 character, generated or your own."
+---
+
 # Menu and HUD images
 
 *All optional.* Most of these are generated. Drop in your own PNG with the same name to replace one.

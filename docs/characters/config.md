@@ -1,3 +1,7 @@
+---
+description: "The Smash 64 character config.yaml: which keys are mandatory, which are optional, and what each one does."
+---
+
 # config.yaml
 
 Every character folder has a `config.yaml`. `new` writes a working one. Here is Ryu's, shortened (only two parts are required):

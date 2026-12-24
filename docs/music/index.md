@@ -1,3 +1,7 @@
+---
+description: "Add songs to Smash 64 as MIDI files in extra_music, with names in the sound test."
+---
+
 # Music
 
 Songs are MIDI files. The build converts them to the game's format, so there is no tool to run.

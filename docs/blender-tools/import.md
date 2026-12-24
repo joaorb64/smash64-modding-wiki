@@ -1,3 +1,7 @@
+---
+description: "Import an edited Blender model back into Smash 64 game files with ssb64_model, from the command line or Blender."
+---
+
 # Write it back
 
 Edit the model, then turn it into game files again.

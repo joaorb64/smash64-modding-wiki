@@ -1,3 +1,7 @@
+---
+description: "Install the tools and build your first Smash 64 +Extra ROM, with build options for compression and ROM size."
+---
+
 # Setup and build
 
 ## What you'll need

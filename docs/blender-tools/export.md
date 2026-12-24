@@ -1,3 +1,7 @@
+---
+description: "Export a Smash 64 character from the ROM to a Blender file with ssb64_model, using Mario as the example."
+---
+
 # Export a model
 
 Example: Mario, straight from the ROM.

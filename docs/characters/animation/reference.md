@@ -1,3 +1,7 @@
+---
+description: "Reference models in Blender for posing Smash 64 animations: grabs, throws, heavy items and shooting."
+---
+
 # Reference models
 
 The export adds helper models to a hidden **Reference** collection. They are for posing against and are **never imported back**.

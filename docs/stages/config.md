@@ -1,3 +1,7 @@
+---
+description: "The Smash 64 stage config.yaml: mandatory and optional keys, spawns, blast zones, camera and Remix 1P."
+---
+
 # config.yaml
 
 `new-stage` writes a working one. Only two parts are required:

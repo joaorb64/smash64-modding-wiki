@@ -1,3 +1,7 @@
+---
+description: "Projectiles and particle effects for a Smash 64 character, built from PNG frames."
+---
+
 # Projectiles and effects
 
 Two things a move can spawn besides hitboxes:

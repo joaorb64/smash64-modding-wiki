@@ -1,3 +1,7 @@
+---
+description: "Add or remove joints, costumes, textures and model parts on a Smash 64 character in Blender."
+---
+
 # Add or remove parts
 
 Everything here is in the **N64** tab of the 3D viewport (N panel). Then [write the game files](../blender-tools/import.md).

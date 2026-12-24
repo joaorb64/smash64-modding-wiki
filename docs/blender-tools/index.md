@@ -1,3 +1,7 @@
+---
+description: "The ssb64_model Blender tools: export fighters, items and stages from the ROM, edit them in Blender and write game files back."
+---
+
 # Blender tools
 
 The `ssb64_model` tool turns game files into a `.blend` and back, so fighters, items and stages are all edited the same way: export, edit in Blender, write back.

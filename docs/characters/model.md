@@ -1,3 +1,7 @@
+---
+description: "Edit a Smash 64 character model in Blender: meshes, joints, materials and the limits to keep in mind."
+---
+
 # Edit the model
 
 [Export your character](../blender-tools/export.md) and open the `.blend`. The model is in three collections:

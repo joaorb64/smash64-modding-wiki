@@ -1,9 +1,11 @@
 site_name: Smash 64 modding wiki
 site_url: https://joaorb64.github.io/smash64-modding-wiki/
+site_description: Make characters, stages and items for Super Smash Bros. 64 with Smash Remix +Extra and Blender. Guides for models, animations, movesets, collision and builds.
 repo_url: https://github.com/joaorb64/smash64-modding-wiki
 edit_uri: edit/main/docs/
 theme:
   name: material
+  custom_dir: overrides
   palette:
     scheme: slate
   logo: images/logo.png

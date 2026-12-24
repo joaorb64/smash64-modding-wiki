@@ -1,3 +1,7 @@
+---
+description: "Make a Smash 64 projectile from sprite frames and a hitbox YAML with projectile_builder.py."
+---
+
 # Projectiles
 
 A projectile is a few sprite frames plus a hitbox. A script turns them into two files the character loads.

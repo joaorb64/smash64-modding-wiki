@@ -1,3 +1,7 @@
+---
+description: "Smash 64 modding reference: tools, glossary and the repo guides."
+---
+
 # Reference
 
 ## Tools

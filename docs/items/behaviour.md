@@ -1,3 +1,7 @@
+---
+description: "Write the behaviour of a Smash 64 item in assembly, starting from the Banana Peel example."
+---
+
 # Behaviour
 
 An item's code is `BananaPeel.asm`, compiled into `scope Item { scope BananaPeel { ... } }`. It and the template are complete, commented examples, and Remix's own items in `src/items/` show more involved things.

@@ -1,3 +1,7 @@
+---
+description: "Joints and hurtboxes of a Smash 64 character: edit joint attributes and hurtbox shapes in Blender."
+---
+
 # Joints and hurtboxes
 
 ## Hurtboxes

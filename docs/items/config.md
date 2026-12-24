@@ -1,3 +1,7 @@
+---
+description: "The Smash 64 item config.yaml: mandatory and optional keys, attributes and name images."
+---
+
 # config.yaml
 
 ```yaml

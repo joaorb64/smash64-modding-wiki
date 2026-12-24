@@ -1,3 +1,7 @@
+---
+description: "Every field of the Smash 64 item attributes footer: hit, reactions, body and drawing."
+---
+
 # Item attributes
 
 Every item has a **footer** of `0x48` bytes in its hitbox file (`..._hitbox.bin`) that holds its stats. The `attributes:` block in the item's [config.yaml](../items/config.md) writes into it at build time. A field you leave out keeps the value in the file.

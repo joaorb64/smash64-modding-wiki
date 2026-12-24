@@ -1,3 +1,7 @@
+---
+description: "Edit Smash 64 character textures and add costumes as PNG files, then reload them in Blender."
+---
+
 # Textures and costumes
 
 Every texture is a PNG in `OUT_MARIO/textures/`. Edit it in any image editor, then click **Reload Textures** in Blender.

@@ -1,3 +1,7 @@
+---
+description: "Add hazards with hazards.asm and songs to a Smash 64 stage."
+---
+
 # Hazards and music
 
 ## Hazards

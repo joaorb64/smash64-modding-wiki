@@ -2,14 +2,14 @@
 
 ```yaml
 files:                           # REQUIRED: the model and its item data
-  - [my_item, "08F4", "3FFFC"]
-  - [my_item_hitbox, "3FFFC", "0000"]
+  - [banana, "08F4", "3FFFC"]
+  - [banana_hitbox, "3FFFC", "0000"]
 
-name: "My Item"
+name: "Banana Peel"
 rate: 5
 
 attributes:
-  file: my_item_hitbox
+  file: banana_hitbox
   weight: light                  # light | heavy
   type: throw                    # melee | shoot | throw | collision | other
   damage: 8
@@ -44,4 +44,13 @@ attributes:
 
 ## Name images
 
-The names are drawn at build time with the fonts the game used: Myriad for the Item Switch and Training menu, Quartz for the held-item display. A name wider than 86 px takes two lines in the Training menu. A character the font lacks fails the build, so give your own PNGs in `name_images:` then.
+The names are drawn at build time with the fonts the game used: Myriad for the Item Switch and Training menu, Quartz for the held-item display. A name wider than 86 px takes two lines in the Training menu. A character the font lacks fails the build, so give your own PNGs in `name_images:` then:
+
+```yaml
+name_images:
+  item_switch: item_switch.png     # up to 112 x 12, white text on transparent
+  training: training.png           # up to 100 x 19
+  training_hud: training_hud.png   # up to 100 x 16
+```
+
+The generated ones are written to `build/extra_items/<Name>/name_*.png` on every build, a good starting point to edit.

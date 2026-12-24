@@ -1,6 +1,6 @@
 # Behaviour
 
-An item's code is `MyItem.asm`, compiled into `scope Item { scope MyItem { ... } }`. The template is a complete, commented example, and Remix's own items in `src/items/` show more involved things.
+An item's code is `BananaPeel.asm`, compiled into `scope Item { scope BananaPeel { ... } }`. It and the template are complete, commented examples, and Remix's own items in `src/items/` show more involved things.
 
 ## What the item must define
 
@@ -18,6 +18,10 @@ item_info_array:                  // ITDesc: id, file, attributes offset, state 
 An item is a table of **states**, each with its own procs: update, map collision, hit, shield, hop, setoff, reflect, damage. Switch states with `itMainSetStatus`. A proc returns `v0 = TRUE` to destroy the item, so return 0 otherwise.
 
 Per-item memory is `0x350` to `0x35F` of the item's struct.
+
+## Example: Banana Peel
+
+Banana Peel is a throwing item. Its code sets what happens on a thrown hit: an airborne fighter takes the weak hit, but one who was **grounded** when it connected takes the same damage with no knockback and slips, falling onto their back. It's the same states and procs as above, just with different hit reactions.
 
 ## Generated for you
 

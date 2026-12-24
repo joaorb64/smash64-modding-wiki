@@ -26,6 +26,7 @@
 ## Pages
 
 - [Collision rules](collision.md)
+- [Item attributes](item-attributes.md)
 
 ## Where to read more
 

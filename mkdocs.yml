@@ -104,6 +104,7 @@ nav:
   - Reference:
     - reference/index.md
     - Collision rules: reference/collision.md
+    - Item attributes: reference/item-attributes.md
   - Blender Tools:
     - blender-tools/index.md
     - Export a model: blender-tools/export.md

@@ -25,7 +25,7 @@ attributes:
 | `name` | Optional | Name on the Item Switch and in Training mode |
 | `training_name` | Optional | Training menu text, with `\n` to pick the line split |
 | `rate` | Optional | Spawn weight on every stage (Remix's items use 5) |
-| `attributes` | Optional | Damage, knockback, size, weight, sounds and so on. Anything left out keeps what's in the file |
+| `attributes` | Optional | (all fields in [Item attributes](../reference/item-attributes.md)) Damage, knockback, size, weight, sounds and so on. Anything left out keeps what's in the file |
 | `sounds` | Optional | Sound effects, played with `FGM.<NAME>` |
 | `name_images` | Optional | Your own PNGs instead of the generated name images |
 

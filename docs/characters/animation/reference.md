@@ -15,9 +15,16 @@ use **Move to <bone>** to see which joint it follows.
 
 Examples, each posed in its action:
 
-**Throwing:** the opponent plays a thrown animation (`Thrown1`) while Mario plays `ThrowF`. The opponent is anchored to the heavy item joint.
+**Holding:** the opponent hangs on the heavy item joint while Mario holds him (`Grab`, end of the animation).
 
-![Throwing an opponent](ref_grab.png)
+![Holding an opponent](ref_grab.png)
+
+**Throwing:** Mario plays `ThrowF` and the opponent plays `ThrownMarioBros`.
+
+![Throwing an opponent](ref_throw.png)
+
+The opponent's animation is **selectable**: pick it in the Grabbed Opponent action list. Which one a throw
+really uses is set by the thrower's `thrown_status`, so match it to your character (`Thrown1`, `Thrown2`, `ThrownDK`, `ThrownMarioBros`...).
 
 **Heavy item:** the crate as Mario starts to lift it (`HeavyItemPickup`).
 

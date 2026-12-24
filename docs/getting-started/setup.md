@@ -27,9 +27,22 @@ If the folder isn't there yet, run the build once. It downloads Smash Remix and 
 | Windows | `build.bat` |
 | Linux | `./build.sh` |
 
-The first build takes a few minutes. The ROM is written to the repo root as `ssb64asm_extra.z64`.
-Later builds reuse a cache and are much faster.
+The ROM is written to the repo root as `ssb64asm_extra.z64`.
 
-## Smaller ROM
+The first build takes a few minutes because it compresses and caches your files.
+Later builds only redo what changed, so they're much faster.
 
-The default is about 58 MB. Options go in `build_options.yaml`, for example `no_dk_rap` or `no_opening_movie`.
+## Build options
+
+Set them in `build_options.yaml`, or pass the same name as a flag (`./build.sh --no_dk_rap`).
+
+| Option | Effect |
+|---|---|
+| `compression` | Codec per file group: `none`, `lz4` (fast), `aplib` (smaller). The default fits in 64 MiB |
+| `rgba16_clear_images` | 1P clear images at half the size (on by default) |
+| `half_clear_images` | Even smaller, softer images |
+| `no_clear_images` | Blank clear images |
+| `no_dk_rap` | Remove the DK Rap voice, saves 1.2 MB |
+| `no_opening_movie` | Remove the unused intro movie, saves 0.7 MB |
+
+To rebuild from scratch, ignore the cache with `SMASHREMIX_NO_CACHE=1`.

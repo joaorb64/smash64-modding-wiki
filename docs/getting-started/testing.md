@@ -21,4 +21,4 @@ Leave out `Name` to pick from a list.
 ## When it breaks
 
 - Logs are in `build/` (`build.log`, `bass.log`).
-- Rebuild from scratch: `SMASHREMIX_NO_CACHE=1 ./build.sh`.
+- Rebuild from scratch: see [Build options](setup.md#build-options).

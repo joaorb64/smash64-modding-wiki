@@ -81,6 +81,13 @@ nav:
     - Sounds: characters/sounds.md
     - Menu and HUD images: characters/menus-hud.md
     - Bio and data screen: characters/bio.md
+  - Stages:
+    - stages/index.md
+    - New stage: stages/new-stage.md
+    - Edit the stage: stages/model.md
+    - Collision and camera: stages/collision.md
+    - config.yaml: stages/config.md
+    - Hazards and music: stages/hazards-music.md
   - Blender Tools:
     - blender-tools/index.md
     - Export a model: blender-tools/export.md

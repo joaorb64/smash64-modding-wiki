@@ -1,5 +1,12 @@
 # Smash 64 Modding Wiki
 
 Make characters, stages and items for Smash 64 with **Smash Remix +Extra** and Blender.
+No hex editing, no GoldEditor.
 
-Under construction. Older GoldEditor guides are in the **Legacy** tab.
+| Start here | |
+|---|---|
+| [Setup and build](getting-started/setup.md) | Get the tools, build your first ROM |
+| [Folder layout](getting-started/folders.md) | Where characters and stages live |
+| [Testing](getting-started/testing.md) | Run your build, build only what you're working on |
+
+Older GoldEditor guides are in **Legacy Tools**.

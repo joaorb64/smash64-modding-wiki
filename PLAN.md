@@ -1,7 +1,7 @@
 # Wiki rework plan
 
 Goal: the wiki teaches modding through smashremix-plus-extra (the appender) + `ssb64_model` + Blender,
-not GoldEditor (GE). Old pages move to a Legacy tab, nothing is deleted.
+not GoldEditor (GE). Old pages move to a Legacy Tools tab, nothing is deleted.
 
 Conventions
 - Stage example: Dream Land. Character examples: Mario and Kirby.
@@ -19,13 +19,13 @@ Conventions
 5. Items and assists
 6. Effects and sound
 7. Reference
-8. Legacy (GE era)
+8. Legacy Tools (GE era)
 
 ## Items
 
 | # | Item | Content |
 |---|------|---------|
-| 0 | Infrastructure | mkdocs nav (Legacy tab), move old pages to docs/Legacy/ with redirects, banner on each legacy page, screenshot recipe (Blender flatpak, headless or on-screen) |
+| 0 | Infrastructure | mkdocs nav (Legacy Tools tab), move old pages to docs/Legacy/ with redirects, banner on each legacy page, screenshot recipe (Blender flatpak, headless or on-screen) |
 | 1 | Home + Getting started | What +Extra is, the appender, folder layout, requirements, first build, running in an emulator, `build_single_*` |
 | 2 | Blender + ssb64_model setup | Install addon/panels, export a model from the ROM (Mario), the N64 panels, import back, "Write Game Files" |
 | 3 | Characters 1: new fighter from Mario | `new_character.py`, config.yaml tour, build, test |

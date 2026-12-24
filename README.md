@@ -24,7 +24,7 @@ only shows authors when `MKDOCS_GIT_COMMITTERS_APIKEY` is set; otherwise it warn
 ## Layout
 
 - `docs/` pages, one folder per tab. Images go next to the page that uses them.
-- `docs/Legacy/` old GoldEditor-era pages, kept for reference. Old URLs redirect there.
+- `docs/legacy-tools/` old GoldEditor-era pages, kept for reference. Old URLs redirect there.
 - `PLAN.md` rework plan.
 - Pushing to `main` deploys to GitHub Pages (`.github/workflows/ci.yml`).
 

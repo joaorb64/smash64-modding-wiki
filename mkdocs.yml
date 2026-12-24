@@ -28,22 +28,22 @@ plugins:
   - search
   - redirects:
       redirect_maps:
-        'Wiki/characters/addingexternalfiletocharacter.md': 'Legacy/characters/addingexternalfiletocharacter.md'
-        'Wiki/characters/animationexporting.md': 'Legacy/characters/animationexporting.md'
-        'Wiki/characters/animationflags.md': 'Legacy/characters/animationflags.md'
-        'Wiki/characters/animationimporting.md': 'Legacy/characters/animationimporting.md'
-        'Wiki/characters/characterRigModification.md': 'Legacy/characters/characterRigModification.md'
-        'Wiki/characters/gfx.md': 'Legacy/characters/gfx.md'
-        'Wiki/characters/modelimport.md': 'Legacy/characters/modelimport.md'
-        'Wiki/characters/shieldpose.md': 'Legacy/characters/shieldpose.md'
-        'Wiki/characters/transparenttextures.md': 'Legacy/characters/transparenttextures.md'
-        'Wiki/Getting Started/Tools.md': 'Legacy/getting-started/Tools.md'
-        'Wiki/index.md': 'Legacy/old-home/index.md'
-        'Wiki/software/blender.md': 'Legacy/software/blender.md'
-        'Wiki/stages/index.md': 'Legacy/stages/index.md'
-        'Wiki/stages/stageimport.md': 'Legacy/stages/stageimport.md'
-        'Wiki/testing/shieldpose.md': 'Legacy/testing/shieldpose.md'
-        'Wiki/testing/test.md': 'Legacy/testing/test.md'
+        'Wiki/characters/addingexternalfiletocharacter.md': 'legacy-tools/characters/addingexternalfiletocharacter.md'
+        'Wiki/characters/animationexporting.md': 'legacy-tools/characters/animationexporting.md'
+        'Wiki/characters/animationflags.md': 'legacy-tools/characters/animationflags.md'
+        'Wiki/characters/animationimporting.md': 'legacy-tools/characters/animationimporting.md'
+        'Wiki/characters/characterRigModification.md': 'legacy-tools/characters/characterRigModification.md'
+        'Wiki/characters/gfx.md': 'legacy-tools/characters/gfx.md'
+        'Wiki/characters/modelimport.md': 'legacy-tools/characters/modelimport.md'
+        'Wiki/characters/shieldpose.md': 'legacy-tools/characters/shieldpose.md'
+        'Wiki/characters/transparenttextures.md': 'legacy-tools/characters/transparenttextures.md'
+        'Wiki/Getting Started/Tools.md': 'legacy-tools/getting-started/Tools.md'
+        'Wiki/index.md': 'legacy-tools/old-home/index.md'
+        'Wiki/software/blender.md': 'legacy-tools/software/blender.md'
+        'Wiki/stages/index.md': 'legacy-tools/stages/index.md'
+        'Wiki/stages/stageimport.md': 'legacy-tools/stages/stageimport.md'
+        'Wiki/testing/shieldpose.md': 'legacy-tools/testing/shieldpose.md'
+        'Wiki/testing/test.md': 'legacy-tools/testing/test.md'
   # - git-authors
   - git-committers:
       repository: joaorb64/smash64-modding-wiki
@@ -56,3 +56,28 @@ markdown_extensions:
   - admonition
   - pymdownx.details
   - pymdownx.superfences
+nav:
+  - Home: index.md
+  - Getting started:
+    - getting-started/index.md
+    - Setup and build: getting-started/setup.md
+    - Folder layout: getting-started/folders.md
+    - Testing: getting-started/testing.md
+  - Legacy Tools:
+    - legacy-tools/old-home/index.md
+    - legacy-tools/getting-started/Tools.md
+    - legacy-tools/software/blender.md
+    - Characters:
+      - legacy-tools/characters/modelimport.md
+      - legacy-tools/characters/characterRigModification.md
+      - legacy-tools/characters/animationimporting.md
+      - legacy-tools/characters/animationexporting.md
+      - legacy-tools/characters/animationflags.md
+      - legacy-tools/characters/shieldpose.md
+      - legacy-tools/characters/addingexternalfiletocharacter.md
+      - legacy-tools/characters/transparenttextures.md
+      - legacy-tools/characters/gfx.md
+    - Stages:
+      - legacy-tools/stages/stageimport.md
+    - legacy-tools/testing/test.md
+    - legacy-tools/testing/shieldpose.md

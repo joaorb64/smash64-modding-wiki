@@ -38,6 +38,24 @@ The build scales it to size and draws the PNGs from it. To start from the Mario 
 python3 scripts/series_logo.py new extra_characters/MyMario
 ```
 
+How many triangles? The original logos, as a guide:
+
+| Fighter | Logo triangles |
+|---|---|
+| Mario, Luigi | 92 |
+| Kirby | 58 |
+| Donkey Kong | 85 |
+| Fox | 95 |
+| Captain Falcon | 91 |
+| Link | 3 |
+| Ness | 219 |
+| Pikachu, Jigglypuff | 78 |
+| Samus | 40 |
+| Yoshi | 99 |
+| Median | 85 |
+
+Ryu's logo above is 133.
+
 ## Victory theme
 
 Put a MIDI file named `victory_theme.mid` in the folder. It plays on the results screen.

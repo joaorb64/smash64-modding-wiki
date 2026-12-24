@@ -6,7 +6,7 @@
 |---|---|
 | **Costume 0** | The normal model, one object per bone (`hi_j02`, `hi_j04`...) |
 | **Low detail** | The model shown far from the camera |
-| **Model parts** | Alternate pieces, like swapped hands |
+| **Model parts** | Alternate pieces a move can swap in |
 
 Switch what you see with **High / Low / Skeleton** in the N64 Fighter panel.
 

@@ -1,5 +1,11 @@
 # Blender tools
 
-Fighters, items and stages are all edited the same way: export to Blender, edit, write back. The `ssb64_model` tool turns game files into a `.blend` and back.
+The `ssb64_model` tool turns game files into a `.blend` and back, so fighters, items and stages are all edited the same way: export, edit in Blender, write back.
 
-This section covers the two steps every model goes through: **exporting** game files to a `.blend`, and **writing the result back** to the project folder, from the command line or from Blender's N64 panel.
+**What it supports**
+
+- **Fighters:** models (high, low, skeleton), costumes, expressions, model parts, joints, animations, shield and VS poses, hurtboxes and the ECB.
+- **Items and projectiles:** their models, animations and collision size.
+- **Stages:** the layered geometry, material and joint animations, collision lines and stage objects.
+- **Two ways to write back:** the command line, or the **N64** panel inside Blender, which writes straight into your project folder.
+- **Repeatable:** export once and write back as often as you like. Files you didn't touch stay byte-identical.

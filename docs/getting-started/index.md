@@ -3,4 +3,9 @@
 **+Extra** is a build system on top of [Smash Remix](https://github.com/JSsixtyfour/smashremix).
 Put a character or stage in a folder, run the build, get a ROM.
 
-This section gets you from nothing to a running ROM: installing what the build needs and making your first ROM, where each kind of content lives in the project, and how to test it without waiting for a full build every time.
+**What the build does**
+
+- **Adds your content:** characters, stages, items, assists, songs and effects found in their folders go into the ROM, with menu entries, icons and IDs handled for you.
+- **Makes it fit:** compresses and re-compresses vanilla, Remix and extra files, and loads stages and characters on demand so menus stay smooth on console.
+- **Builds fast:** results are cached, so repeat builds only redo what changed, and you can build just one character or stage.
+- **Is configurable:** a handful of build options cover compression, image size and removing optional content.

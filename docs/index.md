@@ -9,4 +9,4 @@ No hex editing, no GoldEditor.
 | [Folder layout](getting-started/folders.md) | Where characters and stages live |
 | [Testing](getting-started/testing.md) | Run your build, build only what you're working on |
 
-Older GoldEditor guides are in **Legacy Tools**.
+Older GoldEditor guides are in [**Legacy Tools**](legacy-tools/old-home/index.md).

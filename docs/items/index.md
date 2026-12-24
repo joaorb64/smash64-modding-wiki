@@ -10,4 +10,3 @@ Extra items are added as **standard items**: no replacing anything.
 - **Behaviour:** states and hit reactions in assembly, with a working template that lands, gets picked up, is thrown, bounces and breaks.
 - **Names:** the Item Switch and Training mode name images are drawn at build time with the game's fonts.
 
-Up to **31** extra items. Assist Trophy summons are items too.

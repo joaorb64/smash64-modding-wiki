@@ -5,7 +5,7 @@ Everything you add is a folder with a `config.yaml`. Delete the folder and it's 
 ```
 extra_characters/   one folder per fighter
 extra_stages/       one folder per stage
-extra_items/        items and assists
+extra_items/        items
 extra_music/        songs
 extra_toggles/      menu toggles
 scripts/            tools (Blender model tools, converters)

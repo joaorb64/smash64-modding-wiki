@@ -16,7 +16,7 @@ Conventions
 2. Getting started: setup, building, quick tour
 3. Characters
 4. Stages
-5. Items and assists
+5. Items
 6. Effects and sound
 7. Reference
 8. Legacy Tools (GE era)
@@ -34,7 +34,6 @@ Conventions
 | 6 | Characters 4: moves and code | Moveset editor, ASM hooks, specials, Kirby copy ability (Kirby example), CSS portrait, series logo, victory theme |
 | 7 | Stages: Dream Land | Export stage, N64 Stage panel, rooms/layers, vertex colouring (existing images get redone), collision, camera, music, hazards, build |
 | 8 | Items | Extra items guide walk-through with a simple example |
-| 9 | Assists | Assist trophy folder, move runner |
 | 10 | GFX and sound | GFX guide (keep the 0x.. webm table in Legacy or Reference), FGM, music MIDI to bin |
 | 11 | Reference | Config keys, file formats (stage collision, ITAttributes), glossary, tools list (Noesis, hex editor, emulators) |
 | 12 | Legacy | Move + label every current page; fix links; short "what is outdated" note per page, keep GE steps |

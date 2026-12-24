@@ -15,7 +15,7 @@ use **Move to <bone>** to see which joint it follows.
 
 Examples, each posed in its action:
 
-**Holding:** the opponent hangs on the heavy item joint while Mario holds him (`GrabPull`, the grab-wait pose).
+**Holding:** the opponent hangs on the heavy item joint while Mario holds him (`GrabPull`; the opponent is on the first frame of his thrown animation).
 
 ![Holding an opponent](ref_grab.png)
 

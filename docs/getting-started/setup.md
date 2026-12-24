@@ -1,6 +1,6 @@
 # Setup and build
 
-## You need
+## What you'll need
 
 - A legal **Smash 64 (USA)** ROM
 - [Git](https://git-scm.com/)

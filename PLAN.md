@@ -66,3 +66,4 @@ for warnings, then commit.
 
 Rule: never say "appender" in the wiki. The public repo is smashremix-plus-extra (guides, scripts and
 build_options.yaml at its root); "appender/" only exists in the private smashremix-extra.
+- Page headings: "What you'll need" (not "You need").

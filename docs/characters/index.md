@@ -4,3 +4,8 @@
 2. [Edit the model](model.md)
 3. [Textures and costumes](textures.md)
 4. [Kirby hat](kirby-hat.md)
+5. [config.yaml](config.md)
+6. [Moveset files](moveset.md)
+7. [Sounds](sounds.md)
+8. [Menu and HUD images](menus-hud.md)
+9. [Bio and data screen](bio.md)

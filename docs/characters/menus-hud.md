@@ -1,0 +1,41 @@
+# Menu and HUD images
+
+Most of these are made for you. Drop in your own PNG with the same name to replace one.
+
+![Menu images](menu_images.png)
+
+| File | Size | Where it shows |
+|---|---|---|
+| `portrait.png` | any | A picture the build turns into the two select-screen portraits |
+| `portrait_base.png`, `portrait_flash.png` | 32x32 | The finished portraits (use these instead of `portrait.png`) |
+| `nameplate.png` | 72x16 | Name on the character select screen |
+| `nameplate_singleplayer.png` | 12 tall | Name in 1P mode |
+| `series_logo.obj` | - | 3D series logo, also makes `series_logo.png` and `hud.png` |
+| `hud.png` | about 28x26 | Emblem next to the damage percent |
+| `stock_icon_0.png`... | about 8x10 | Stock icon, one per costume |
+| `1p_clear.png` | 300x220 | Picture on the 1P mode clear screen |
+
+Nameplates are drawn from the character's name when the file is missing.
+
+## Stock icons
+
+One per costume, `stock_icon_0.png` to `stock_icon_7.png` for eight costumes:
+
+![Stock icons](stock_icons.png)
+
+A costume without its own icon uses `stock_icon_0.png`. The icons share one 16-color texture,
+so use at most 15 different color combinations across costumes.
+
+## Series logo
+
+A 3D model of the logo, facing the front, as `series_logo.obj` (or `.gltf`, `.glb`). The build
+scales it to size and draws the PNGs from it. To start from the Mario logo template:
+
+```
+python3 scripts/series_logo.py new extra_characters/MyMario
+```
+
+## Victory theme
+
+Put a MIDI file named `victory_theme.mid` in the folder. It plays on the results screen.
+Every channel needs a program change before its first note.

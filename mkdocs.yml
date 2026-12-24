@@ -69,6 +69,11 @@ nav:
     - Edit the model: characters/model.md
     - Textures and costumes: characters/textures.md
     - Kirby hat: characters/kirby-hat.md
+    - config.yaml: characters/config.md
+    - Moveset files: characters/moveset.md
+    - Sounds: characters/sounds.md
+    - Menu and HUD images: characters/menus-hud.md
+    - Bio and data screen: characters/bio.md
   - Blender Tools:
     - blender-tools/index.md
     - Export a model: blender-tools/export.md

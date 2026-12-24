@@ -34,6 +34,6 @@ The N64 Fighter panel is where you work:
 | High / Low / Skeleton | Switch which model you see |
 | Costume | Pick, add or remove costumes |
 | Reload Textures | Re-read textures you edited |
-| Model parts | Alternate meshes, |
+| Model parts | Alternate meshes |
 
 Next: [write it back](import.md).

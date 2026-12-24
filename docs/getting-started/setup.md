@@ -40,7 +40,7 @@ Set them in `build_options.yaml`, or pass the same name as a flag (`./build.sh -
 |---|---|
 | `compression` | Codec per file group: `none`, `lz4` (fast), `aplib` (smaller). The default fits in 64 MiB |
 | `rgba16_clear_images` | 1P clear images at half the size (on by default) |
-| `half_clear_images` | Even smaller, softer images |
+| `half_clear_images` | Half-resolution clear images, blurrier but smaller |
 | `no_clear_images` | Blank clear images |
 | `no_dk_rap` | Remove the DK Rap voice, saves 1.2 MB |
 | `no_opening_movie` | Remove the unused intro movie, saves 0.7 MB |

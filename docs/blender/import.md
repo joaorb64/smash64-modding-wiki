@@ -2,7 +2,15 @@
 
 Edit the model, then turn it into game files again.
 
-## Write Game Files
+## Import
+
+```
+python3 scripts/ssb64_model/ssb64_model.py import OUT_RYU
+```
+
+A model exported from a repo folder goes back to that folder. For a ROM export like Mario, add the folder to write to.
+
+## Or from Blender: Write Game Files
 
 In the N64 tab, find **N64 Game Files** and click **Write Game Files**.
 
@@ -13,14 +21,6 @@ When it finishes, the panel lists the files to copy into your character folder
 
 !!! note
     On first use, click **Install Tools** (it installs what Blender needs, once).
-
-## From the command line
-
-```
-python3 scripts/ssb64_model/ssb64_model.py import OUT_RYU
-```
-
-A model exported from a repo folder goes back to that folder. For a ROM export like Mario, add the folder to write to.
 
 ## Test it
 

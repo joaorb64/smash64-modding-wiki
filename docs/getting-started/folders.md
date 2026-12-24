@@ -12,7 +12,7 @@ scripts/            tools (Blender model tools, converters)
 build_options.yaml  build settings
 ```
 
-## A character
+## Characters
 
 ```
 Ryu/
@@ -25,7 +25,7 @@ Ryu/
   portrait_base.png
 ```
 
-## A stage
+## Stages
 
 ```
 MyStage/

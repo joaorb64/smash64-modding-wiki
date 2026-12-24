@@ -68,6 +68,7 @@ nav:
     - New character: characters/new-character.md
     - Edit the model: characters/model.md
     - Textures and costumes: characters/textures.md
+    - Kirby hat: characters/kirby-hat.md
   - Model Tools:
     - model-tools/index.md
     - Export a model: model-tools/export.md

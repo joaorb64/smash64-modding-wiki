@@ -29,4 +29,4 @@ Examples, each posed in its action:
 
 !!! warning "Fix the item joint before animating"
     Place and rotate the item joint so the reference items sit right in the hand. Animations are posed
-    around it, so changing it later breaks every animation that holds an item.
+    around it, so if you change it later, the item will be misplaced in every animation where the character holds one.

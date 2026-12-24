@@ -5,8 +5,8 @@ open the `.blend`, and switch to the **Animation** workspace.
 
 !!! warning "Place the item joint first"
     Held items follow the item joint (`joint_13` light, `joint_24` heavy). Move and rotate it **before**
-    animating, using the [reference items](reference.md). Fixing it later means redoing every animation
-    that holds an item.
+    animating, using the [reference items](reference.md). If you change it later, the item will be
+    misplaced in every animation where the character holds one, and you'll have to fix them all.
 
 ![Mario's Jab1 in the Animation workspace](animation_workspace.png)
 

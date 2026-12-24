@@ -28,8 +28,11 @@ so use at most 15 different color combinations across costumes.
 
 ## Series logo
 
-A 3D model of the logo, facing the front, as `series_logo.obj` (or `.gltf`, `.glb`). The build
-scales it to size and draws the PNGs from it. To start from the Mario logo template:
+A flat or 3D model of the logo, facing the front, as `series_logo.obj` (or `.gltf`, `.glb`). Ryu's, opened in Blender:
+
+![Ryu's series logo](series_logo_blender.png)
+
+The build scales it to size and draws the PNGs from it. To start from the Mario logo template:
 
 ```
 python3 scripts/series_logo.py new extra_characters/MyMario

@@ -69,10 +69,10 @@ nav:
     - Edit the model: characters/model.md
     - Textures and costumes: characters/textures.md
     - Kirby hat: characters/kirby-hat.md
-  - Model Tools:
-    - model-tools/index.md
-    - Export a model: model-tools/export.md
-    - Write it back: model-tools/import.md
+  - Blender Tools:
+    - blender-tools/index.md
+    - Export a model: blender-tools/export.md
+    - Write it back: blender-tools/import.md
   - Legacy Tools:
     - legacy-tools/old-home/index.md
     - legacy-tools/getting-started/Tools.md

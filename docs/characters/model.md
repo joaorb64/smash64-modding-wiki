@@ -1,6 +1,6 @@
 # Edit the model
 
-[Export your character](../model-tools/export.md) and open the `.blend`. The model is in three collections:
+[Export your character](../blender-tools/export.md) and open the `.blend`. The model is in three collections:
 
 | Collection | What |
 |---|---|
@@ -54,6 +54,6 @@ A new material with an image works as is. It becomes a 16-color texture.
 
 ## Write it back
 
-[Write the game files](../model-tools/import.md), then build and test.
+[Write the game files](../blender-tools/import.md), then build and test.
 
 Next: [textures and costumes](textures.md).

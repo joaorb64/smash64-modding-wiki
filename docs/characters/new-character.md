@@ -36,7 +36,7 @@ num_costumes: 5
 |---|---|
 | `base_character` | The vanilla fighter this one copies |
 | `name` | Name shown in the menus |
-| `num_costumes` | How many costumes (see [Models](../model-tools/export.md)) |
+| `num_costumes` | How many costumes (see [Models](../blender-tools/export.md)) |
 | `offsets`, `files` | Written by the tools. Leave them alone |
 
 ## Build and play
@@ -52,4 +52,4 @@ A single-character build takes under a minute. Load `ssb64asm_extra.z64`. **My M
 
 ## Next
 
-Change the look: [export the model](../model-tools/export.md), edit it, [write it back](../model-tools/import.md).
+Change the look: [export the model](../blender-tools/export.md), edit it, [write it back](../blender-tools/import.md).

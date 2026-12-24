@@ -28,7 +28,7 @@ Here is Ryu's, with his headband:
 
 ## Write it back
 
-Use [Write Game Files](../model-tools/import.md), or:
+Use [Write Game Files](../blender-tools/import.md), or:
 
 ```
 python3 scripts/ssb64_model/ssb64_model.py import OUT_MARIO

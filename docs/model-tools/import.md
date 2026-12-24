@@ -5,10 +5,10 @@ Edit the model, then turn it into game files again.
 ## Import
 
 ```
-python3 scripts/ssb64_model/ssb64_model.py import OUT_RYU
+python3 scripts/ssb64_model/ssb64_model.py import OUT_MARIO
 ```
 
-A model exported from a repo folder goes back to that folder. For a ROM export like Mario, add the folder to write to.
+The files are written back into `extra_characters/MyMario`, the folder you exported from.
 
 ## Or from Blender: Write Game Files
 

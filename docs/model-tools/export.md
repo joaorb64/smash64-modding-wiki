@@ -7,17 +7,25 @@ Example: Mario, straight from the ROM.
 - [Blender](https://www.blender.org/)
 - Your ROM at `smashremix/roms/ssb.rom`
 
+## Make a character folder
+
+```
+python3 scripts/ssb64_model/ssb64_model.py new MARIO extra_characters/MyMario
+```
+
+This creates a new character that starts as a copy of Mario.
+
 ## Export
 
 ```
-python3 scripts/ssb64_model/ssb64_model.py export smashremix/roms/ssb.rom MARIO OUT_MARIO
+python3 scripts/ssb64_model/ssb64_model.py export extra_characters/MyMario OUT_MARIO
 ```
 
 This writes `OUT_MARIO/model.blend`, plus the textures and previews. It takes about 20 seconds.
 
 !!! tip
-    Characters already in your repo work too: `export extra_characters/Ryu OUT_RYU`.
-    Stages and items use the same command, see their pages.
+    To only look at a vanilla fighter, export it straight from the ROM:
+    `export smashremix/roms/ssb.rom MARIO OUT_MARIO`. To write changes back, you need a character folder like the one above.
 
 ## Open it
 

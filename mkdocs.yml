@@ -89,6 +89,11 @@ nav:
     - config.yaml: stages/config.md
     - Hazards and music: stages/hazards-music.md
     - Extra files and items: stages/extra-files.md
+  - Items:
+    - items/index.md
+    - New item: items/new-item.md
+    - config.yaml: items/config.md
+    - Behaviour: items/behaviour.md
   - Blender Tools:
     - blender-tools/index.md
     - Export a model: blender-tools/export.md

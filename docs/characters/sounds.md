@@ -1,6 +1,6 @@
 # Sounds
 
-Put `.wav` files in the character's `sounds/` folder. The build converts them to the game's format.
+*Optional.* Put `.wav` files in the character's `sounds/` folder. The build converts them to the game's format.
 
 ```
 Ryu/

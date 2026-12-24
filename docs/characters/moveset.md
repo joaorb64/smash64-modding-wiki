@@ -1,6 +1,6 @@
 # Moveset files
 
-A move is a `.bin` file in the character's `moveset/` folder: hitboxes, sounds, effects and timing for one action.
+*Optional.* A move is a `.bin` file in the character's `moveset/` folder: hitboxes, sounds, effects and timing for one action.
 
 ```
 MyMario/

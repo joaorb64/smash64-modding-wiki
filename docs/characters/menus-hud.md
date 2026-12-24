@@ -1,6 +1,6 @@
 # Menu and HUD images
 
-Most of these are generated. Drop in your own PNG with the same name to replace one.
+*All optional.* Most of these are generated. Drop in your own PNG with the same name to replace one.
 
 ![Menu images](menu_images.png)
 

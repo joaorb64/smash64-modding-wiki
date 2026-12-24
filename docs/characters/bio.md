@@ -1,6 +1,6 @@
 # Bio and data screen
 
-The data screen shows the character's name, a bio, the games they appear in, and their specials.
+*Optional.* The data screen shows the character's name, a bio, the games they appear in, and their specials.
 Write the text in `config.yaml`. The build draws the images.
 
 ```yaml

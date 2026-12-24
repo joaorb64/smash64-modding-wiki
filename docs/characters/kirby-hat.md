@@ -1,6 +1,6 @@
 # Kirby hat
 
-When Kirby inhales your character, he copies the power and wears a hat. The hat is a 3D model, edited like any other.
+*Optional.* When Kirby inhales your character, he copies the power and wears a hat. The hat is a 3D model, edited like any other.
 
 ## Make one
 

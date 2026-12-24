@@ -1,6 +1,6 @@
 # Menu and HUD images
 
-Most of these are made for you. Drop in your own PNG with the same name to replace one.
+Most of these are generated. Drop in your own PNG with the same name to replace one.
 
 ![Menu images](menu_images.png)
 
@@ -15,7 +15,7 @@ Most of these are made for you. Drop in your own PNG with the same name to repla
 | `stock_icon_0.png`... | about 8x10 | Stock icon, one per costume |
 | `1p_clear.png` | 300x220 | Picture on the 1P mode clear screen |
 
-Nameplates are drawn from the character's name when the file is missing.
+Nameplates are generated from the character's name when the file is missing.
 
 ## Stock icons
 

@@ -33,12 +33,30 @@ attributes:
   star_ko_fgm: "FFE2"
 ```
 
-## Sample rate
+## Sound settings
 
-Sounds play at 16 kHz by default. For a different rate:
+Change how a sound is made with `sounds_special`, by the same id:
 
 ```yaml
 sounds_special:
   "FFE7":
     sample_rate: 22050
+    loop: true
 ```
+
+| Key | Default | Meaning |
+|---|---|---|
+| `sample_rate` | 16000 | Playback rate in Hz |
+| `fgm_type` | `VOICE` | Kind of sound (voice, effect...) |
+| `reverb` | 0 | Reverb amount |
+| `loop` | false | Repeat the whole sound until it is stopped |
+| `length` | auto | How long the game plays it, in frames |
+
+## Looping sounds
+
+With `loop: true` the sound repeats forever, so something has to stop it: a moveset sound
+event stops when the action changes, or use the stop-sound command in the moveset.
+
+## Shared sounds
+
+If two characters (or stages) use the same sound with the same settings, the build stores it once.

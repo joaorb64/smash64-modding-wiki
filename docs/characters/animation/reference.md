@@ -15,9 +15,9 @@ use **Move to <bone>** to see which joint it follows.
 
 Examples, each posed in its action:
 
-**Grabbing:** the opponent hangs on the heavy item joint (`GrabPull`, opponent plays `CapturePulled`).
+**Throwing:** the opponent plays a thrown animation (`Thrown1`) while Mario plays `ThrowF`. The opponent is anchored to the heavy item joint.
 
-![Grabbing an opponent](ref_grab.png)
+![Throwing an opponent](ref_grab.png)
 
 **Heavy item:** the crate as Mario starts to lift it (`HeavyItemPickup`).
 

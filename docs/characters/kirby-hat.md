@@ -42,6 +42,8 @@ To preview how the game will draw it:
 python3 scripts/ssb64_model/kirby_hat.py preview extra_characters/MyMario/kirby_hat/kirby_hat.bin hat.png
 ```
 
+![Preview of the hat](kirby_hat_game.png)
+
 ## Variants can copy the hat
 
 If several characters use the same hat (variants of one fighter), give each its own copy of `kirby_hat.bin`.

@@ -17,10 +17,10 @@ When it finishes, the panel lists the files to copy into your character folder
 ## From the command line
 
 ```
-python3 scripts/ssb64_model/ssb64_model.py import OUT_MARIO extra_characters/OUT_MARIO
+python3 scripts/ssb64_model/ssb64_model.py import OUT_RYU
 ```
 
-The last argument is the character folder to write into.
+A model exported from a repo folder goes back to that folder. For a ROM export like Mario, add the folder to write to.
 
 ## Test it
 

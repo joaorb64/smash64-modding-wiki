@@ -74,6 +74,10 @@ nav:
       - Shield pose: characters/animation/shield-pose.md
       - VS screen poses: characters/animation/vs-screen.md
       - Reference models: characters/animation/reference.md
+    - Projectiles and effects:
+      - characters/effects/index.md
+      - Projectiles: characters/effects/projectiles.md
+      - Effects: characters/effects/gfx.md
     - Joints and hitboxes: characters/rig.md
     - Add or remove parts: characters/add-remove.md
     - config.yaml: characters/config.md

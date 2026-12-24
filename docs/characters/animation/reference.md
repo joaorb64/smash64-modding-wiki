@@ -19,7 +19,7 @@ Examples, each posed in its action:
 
 ![Holding an opponent](ref_grab.png)
 
-**Throwing:** Mario plays `ThrowB`, spinning the opponent (`ThrownMarioBros`), side view.
+**Throwing:** Mario plays `ThrowB`, spinning the opponent (`ThrownMarioBros`).
 
 ![Throwing an opponent](ref_throw.png)
 

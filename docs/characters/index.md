@@ -9,3 +9,6 @@
 7. [Sounds](sounds.md)
 8. [Menu and HUD images](menus-hud.md)
 9. [Bio and data screen](bio.md)
+10. [Animations](animations.md)
+11. [Shield pose](shield-pose.md)
+12. [Joints and hitboxes](rig.md)

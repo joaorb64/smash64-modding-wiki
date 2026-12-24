@@ -30,7 +30,7 @@ If the folder isn't there yet, run the build once. It downloads Smash Remix and 
 The ROM is written to the repo root as `ssb64asm_extra.z64`.
 
 The first build takes a few minutes because it compresses and caches your files.
-Later builds only redo what changed, so they're much faster.
+Later builds only redo what changed, so they are much faster.
 
 ## Build options
 

@@ -12,7 +12,7 @@ When it finishes, the panel lists the files to copy into your character folder
 (`main.bin`, `character.bin`, animations...). **Open Folder** shows them.
 
 !!! note
-    The first time, click **Install Tools**. It installs Pillow and PyYAML into Blender, once.
+    On first use, click **Install Tools** (it installs what Blender needs, once).
 
 ## From the command line
 

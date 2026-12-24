@@ -103,6 +103,7 @@ nav:
     - music/index.md
   - Reference:
     - reference/index.md
+    - Collision rules: reference/collision.md
   - Blender Tools:
     - blender-tools/index.md
     - Export a model: blender-tools/export.md

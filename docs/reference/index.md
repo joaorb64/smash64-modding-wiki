@@ -23,6 +23,10 @@
 | `files:` | Extra `.bin` files a character, stage or item loads |
 | Moveset | The script that runs a move |
 
+## Pages
+
+- [Collision rules](collision.md)
+
 ## Where to read more
 
 The repo has a detailed guide for each area, next to the code:

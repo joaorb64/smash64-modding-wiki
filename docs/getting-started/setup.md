@@ -5,9 +5,9 @@
 - A legal **Smash 64 (USA)** ROM
 - [Git](https://git-scm.com/)
 - [Blender](https://www.blender.org/) (for models)
-- Windows, or Linux with [uv](https://docs.astral.sh/uv/getting-started/installation/) and `xdelta3`
+- **Windows:** nothing else. `build.bat` downloads uv, Python and the packages on its own.
+- **Linux:** [uv](https://docs.astral.sh/uv/getting-started/installation/) and `xdelta3`.
 
-Python and the other packages are installed for you on the first build.
 
 ## Get the code
 

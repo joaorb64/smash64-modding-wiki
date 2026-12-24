@@ -54,8 +54,8 @@ sounds_special:
 
 ## Looping sounds
 
-With `loop: true` the sound repeats forever, so something has to stop it: a moveset sound
-event stops when the action changes, or use the stop-sound command in the moveset.
+With `loop: true` the sound repeats forever, so something has to stop it: play it with moveset command `0x3C`
+(it stops when the action changes) or stop it yourself with command `0x40`.
 
 ## Shared sounds
 

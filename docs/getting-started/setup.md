@@ -15,9 +15,6 @@ Python and the other packages are installed for you on the first build.
 git clone https://github.com/joaorb64/smashremix-plus-extra
 ```
 
-!!! tip
-    Clone to a normal local folder, not OneDrive.
-
 ## Add your ROM
 
 Copy the ROM to `smashremix/roms/ssb.rom` (rename `.z64` to `.rom`).

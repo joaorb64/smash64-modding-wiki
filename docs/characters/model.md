@@ -7,6 +7,7 @@
 | **Costume 0** | The normal model, one object per bone (`hi_j02`, `hi_j04`...) |
 | **Low detail** | The model shown far from the camera |
 | **Model parts** | Alternate pieces a move can swap in |
+| **Electric skeleton** | The X-ray skeleton shown when the fighter is shocked |
 
 Switch what you see with **High / Low / Skeleton** in the N64 Fighter panel.
 
@@ -23,15 +24,15 @@ If the import finds a problem, it stops and names the object.
 
 The original fighters, as a guide:
 
-| Fighter | High | Low |
-|---|---|---|
-| Mario | 320 | 200 |
-| Kirby | 256 | 182 |
-| Captain Falcon | 319 | 200 |
-| Donkey Kong | 318 | 200 |
-| Fox | 306 | 193 |
-| Link | 338 | 207 |
-| Median of all 12 | 317 | 200 |
+| Fighter | High | Low | Skeleton |
+|---|---|---|---|
+| Mario | 320 | 200 | 197 |
+| Kirby | 256 | 182 | 182 |
+| Captain Falcon | 319 | 200 | 151 |
+| Donkey Kong | 318 | 200 | 195 |
+| Fox | 306 | 193 | 175 |
+| Link | 338 | 207 | 141 |
+| Median of all 12 | 317 | 200 | 175 |
 
 Mario's model in the screenshots above is 320 triangles.
 

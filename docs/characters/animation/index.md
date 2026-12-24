@@ -1,7 +1,12 @@
 # Animations
 
-Every animation the fighter plays is a Blender action. [Export your character](../blender-tools/export.md),
+Every animation the fighter plays is a Blender action. [Export your character](../../blender-tools/export.md),
 open the `.blend`, and switch to the **Animation** workspace.
+
+!!! warning "Place the item joint first"
+    Held items follow the item joint (`joint_13` light, `joint_24` heavy). Move and rotate it **before**
+    animating, using the [reference items](reference.md). Fixing it later means redoing every animation
+    that holds an item.
 
 ![Mario's Jab1 in the Animation workspace](animation_workspace.png)
 
@@ -16,7 +21,7 @@ Actions a character doesn't have of its own show the base fighter's, marked with
 
 ## Edit it
 
-Pose the bones and set keys like any Blender animation. Then [write the game files](../blender-tools/import.md).
+Pose the bones and set keys like any Blender animation. Then [write the game files](../../blender-tools/import.md).
 
 - Only animations you changed are written. **Write All (Every Animation)** writes all of them.
 - Keys are reduced automatically to the fewest that play the same motion.
@@ -34,8 +39,10 @@ and a few modes. The checkboxes and the hex value change each other.
 | **Joints added** | Hidden joints this animation moves, like XRotN, TransN, YRotN |
 | **Lock Bones Not in This Animation** | Joints that aren't animated stay frozen, as in game |
 
-**TransN** is the root motion: a dash attack moving forward is TransN moving in Blender too.
-For a move that stays in place, like Mario's `Jab1`, it isn't needed.
+**TransN** is the bone that moves the character. Turn on its flag (**bit 30, `0x40000000`**, shown as TransN in
+*Joints added*) and the game moves the fighter by TransN's translation, like a dash attack going forward.
+Without the flag, the body moves but the fighter stays where it is.
+For a move that stays in place, like Mario's `Jab1`, you don't need it.
 
 ## Other animation files
 

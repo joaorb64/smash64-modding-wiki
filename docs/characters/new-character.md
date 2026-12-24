@@ -53,3 +53,6 @@ A single-character build takes under a minute. Load `ssb64asm_extra.z64`. **My M
 ## Next
 
 Change the look: [export the model](../blender-tools/export.md), edit it, [write it back](../blender-tools/import.md).
+
+!!! warning "Check the item joint before animating"
+    Place and rotate the item joint (`joint_13` light, `joint_24` heavy) using the [reference items](animation/reference.md) first. Changing it later means redoing every animation that holds an item.

@@ -4,7 +4,7 @@
 
 The boxes that opponents hit. Turn on the **Hurtboxes** collection in the outliner.
 
-![Mario's hurtboxes](hurtboxes.png)
+![Hurtboxes (left) and the ECB (right)](animation/hurtboxes_ecb.png)
 
 - Select a bone and open **Bone > N64 Hurtboxes** to add, remove or edit its boxes.
 - Move and scale a box in the viewport. A box can't rotate against its joint.

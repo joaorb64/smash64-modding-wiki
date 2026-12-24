@@ -69,9 +69,13 @@ nav:
     - Edit the model: characters/model.md
     - Textures and costumes: characters/textures.md
     - Kirby hat: characters/kirby-hat.md
-    - Animations: characters/animations.md
-    - Shield pose: characters/shield-pose.md
+    - Animations:
+      - characters/animation/index.md
+      - Shield pose: characters/animation/shield-pose.md
+      - VS screen poses: characters/animation/vs-screen.md
+      - Reference models: characters/animation/reference.md
     - Joints and hitboxes: characters/rig.md
+    - Add or remove parts: characters/add-remove.md
     - config.yaml: characters/config.md
     - Moveset files: characters/moveset.md
     - Sounds: characters/sounds.md

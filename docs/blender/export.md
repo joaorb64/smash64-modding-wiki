@@ -10,18 +10,18 @@ Example: Mario, straight from the ROM.
 ## Export
 
 ```
-python3 scripts/ssb64_model/ssb64_model.py export smashremix/roms/ssb.rom MARIO MyMario
+python3 scripts/ssb64_model/ssb64_model.py export smashremix/roms/ssb.rom MARIO OUT_MARIO
 ```
 
-This writes `MyMario/model.blend`, plus the textures and previews. It takes about 20 seconds.
+This writes `OUT_MARIO/model.blend`, plus the textures and previews. It takes about 20 seconds.
 
 !!! tip
-    Characters already in your repo work too: `export extra_characters/Ryu MyRyu`.
+    Characters already in your repo work too: `export extra_characters/Ryu OUT_RYU`.
     Stages and items use the same command, see their pages.
 
 ## Open it
 
-Open `MyMario/model.blend` in Blender. Press **N** in the 3D view and pick the **N64** tab.
+Open `OUT_MARIO/model.blend` in Blender. Press **N** in the 3D view and pick the **N64** tab.
 
 ![Mario in Blender](mario_blend.png)
 

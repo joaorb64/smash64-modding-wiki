@@ -17,7 +17,7 @@ When it finishes, the panel lists the files to copy into your character folder
 ## From the command line
 
 ```
-python3 scripts/ssb64_model/ssb64_model.py import MyMario extra_characters/MyMario
+python3 scripts/ssb64_model/ssb64_model.py import OUT_MARIO extra_characters/OUT_MARIO
 ```
 
 The last argument is the character folder to write into.

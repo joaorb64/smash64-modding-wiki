@@ -13,7 +13,19 @@ The export adds helper models to a hidden **Reference** collection. They are for
 The **Reference** section of the N64 Fighter panel has an eye button for each. If the item sits wrong in the hand,
 use **Move to <bone>** to see which joint it follows.
 
-![Hammer at the item joint](reference_item.png)
+Examples, each posed in its action:
+
+**Grabbing:** the opponent hangs on the heavy item joint (`GrabPull`, opponent plays `CapturePulled`).
+
+![Grabbing an opponent](ref_grab.png)
+
+**Heavy item:** the crate as Mario starts to lift it (`HeavyItemPickup`).
+
+![Starting to lift a crate](ref_heavy.png)
+
+**Light item:** the Ray Gun while shooting (`RayGunShoot`).
+
+![Shooting the Ray Gun](ref_gun.png)
 
 !!! warning "Fix the item joint before animating"
     Place and rotate the item joint so the reference items sit right in the hand. Animations are posed

@@ -45,7 +45,7 @@ num_costumes: 5
 ./build.sh --single_character MyMario
 ```
 
-Load `ssb64asm_extra.z64`. **My Mario** is on the character select screen and plays like Mario.
+A single-character build takes under a minute. Load `ssb64asm_extra.z64`. **My Mario** is on the character select screen and plays like Mario.
 
 !!! note
     Portraits, name plate and series logo are generated for you. You can replace them later.

@@ -37,6 +37,7 @@ music:
 | `light_angle` | Optional | `[pitch, yaw]` in degrees |
 | `rebirth` | Optional | `[x, y]` of the revival platform |
 | `collision`, `map_objects` | Optional | Rewrite the collision or map objects from YAML |
+| `optimize_display_lists` | Optional | On by default: the build drops wasted drawing commands from `stage.bin`. Set `false` if `hazards.asm` writes into a display list |
 | `mushroom_kingdom_camera` | Optional | Use Mushroom Kingdom's wider, scrolling camera |
 | `files`, `sounds` | Optional | Extra files and sound effects for `hazards.asm` |
 

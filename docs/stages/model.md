@@ -31,6 +31,24 @@ Joints are numbered depth first, and the panel renumbers after every edit.
 !!! warning "Collision groups"
     Layer 1's joints `1..N` carry collision groups `1..N`. Hazards move or hide a group through its joint, so leave those joints where they are.
 
+## Cameras and preview
+
+The `.blend` has two cameras. The stage's background picture shows behind the model in the match camera.
+
+| Camera | Shows |
+|---|---|
+| `Game Camera` | The match camera, framing the camera bounds |
+| `Stage Select preview` | The 3D preview on the stage select screen |
+
+The export writes `previews/stage_front.png` and `previews/stage_icon.png` (the stage select view, zoomed out a little).
+To change the icon view, adjust its camera, save, and run:
+
+```
+python3 scripts/ssb64_model/ssb64_model.py preview OUT_DREAMLAND
+```
+
+Render with **F12** to see the layers stacked the way the game draws them. The viewport depth tests them together.
+
 ## Animation
 
 Animated joints are bones in the **Stage** armature (60 fps). Pose and key them like any Blender animation, then set **Length** and **Loop** in **Bone > N64 Joint Animation**.

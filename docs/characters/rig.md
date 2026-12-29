@@ -40,6 +40,21 @@ everything under it: its meshes, vertex groups and hurtboxes.
 
 Limits: 33 joints, 27 hidden parts.
 
+## Joint flags
+
+**Bone > N64 Joint Flags** works on fighter, item and stage joints.
+
+| Flag | Effect |
+|---|---|
+| Billboard | Faces the camera. The only one fighters read |
+| Billboard, Spinning | Faces the camera, still turns and scales |
+| Camera Yaw Only | Follows the camera's left-right turn (untested) |
+| Camera Pitch Only | Follows the camera's tilt (untested) |
+
+- Model a billboard flat, as seen from the side view: Blender +Z is screen right, -Y is screen up.
+- On a fighter, a billboard is drawn at its parent's joint. Move the parent to place it.
+- Blender doesn't turn billboards toward the camera.
+
 ## Electric skeleton
 
 The skeleton shown when the fighter is shocked. Pick **Skeleton** under Detail in the N64 Fighter panel.

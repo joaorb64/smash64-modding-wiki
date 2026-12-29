@@ -30,6 +30,8 @@ Here is Mario's cap on Kirby, as in the original game:
 - Kirby's body in it is only a reference. The game always uses the original body.
 - To hold an item in his hand, add `part<N>_hi_j13` skinned to `joint_13`.
 
+A hat whose colors are the same in every costume keeps them on the extra Kirby costumes Remix adds.
+
 ## Write it back
 
 Use [Write Game Files](../blender-tools/import.md), or:

@@ -12,6 +12,15 @@ Put code in `hazards.asm` in the stage folder and set `hazard_type`. It's compil
 - Hazards move or hide collision by animating or toggling a layer 1 joint.
 - `extra_stages/BattleHarbor` is a small example.
 
+### Tint the fighters
+
+A hazard can give each fighter its own tint, for lighting effects like a passing shadow. Every frame:
+
+1. Set `CharEnvColor.fighter_tint` to 1.
+2. Write an RGBA color with alpha `FF` to the fighter's `fog_color` (player struct `0x0A8C`).
+
+Don't set `is_use_fogcolor`: models with custom display lists (Kazooie's wings) would lose them.
+
 ## Music
 
 The stage's `music:` names songs by ID. A song can live in the stage folder, so the folder is complete on its own:

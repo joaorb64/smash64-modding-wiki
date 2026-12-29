@@ -24,10 +24,10 @@ Use the one closest to what you want to build.
 ## Build it
 
 ```
-./build_single_stage.sh MyDreamLand
+./build.sh --single_stage MyDreamLand
 ```
 
-Windows: `build_single_stage.bat MyDreamLand`. Load `ssb64asm_extra.z64` and pick it on the stage select screen.
+Windows: `build.bat --single_stage MyDreamLand`. Load `ssb64asm_extra.z64` and pick it on the stage select screen.
 It's a plain copy of Dream Land with no hazards, which is the starting point.
 
 ## Edit it

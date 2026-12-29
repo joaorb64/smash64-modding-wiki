@@ -13,7 +13,7 @@ extra_items/        items
 extra_music/        songs
 extra_toggles/      menu toggles
 scripts/            tools (Blender model tools, converters)
-build_options.yaml  build settings
+build_profiles/     build settings (emulator, console)
 ```
 
 ## Characters

@@ -9,7 +9,7 @@ description: "Run your Smash 64 +Extra build in an emulator, build only one char
 - **PC:** [RMG-K](https://github.com/Jay-Day/RMG-K/releases/latest) (also does online with rollback)
 - **Android:** [Joey64](https://github.com/JoeysRetroHandhelds/Joey64)
 
-Load `ssb64asm_extra.z64`.
+Load `ssb64asm_extra.z64`. The default build is over 64 MiB, so use an emulator that takes large ROMs.
 
 ## Build only what you're working on
 
@@ -18,9 +18,9 @@ A full build adds every extra character and stage. To go faster, build one:
 | What | Windows | Linux |
 |---|---|---|
 | One character | `build_single_character.bat Name` | `./build.sh --single_character Name` |
-| One stage | `build_single_stage.bat Name` | `./build_single_stage.sh Name` |
+| One stage | `build.bat --single_stage Name` | `./build.sh --single_stage Name` |
 
-Leave out `Name` to pick from a list.
+`build_single_character.bat` asks for the name if you leave it out.
 
 ## What the build writes
 

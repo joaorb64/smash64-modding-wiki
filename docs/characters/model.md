@@ -31,14 +31,59 @@ The original fighters, as a guide:
 | Fighter | High | Low | Skeleton |
 |---|---|---|---|
 | Mario | 320 | 200 | 197 |
-| Kirby | 256 | 182 | 182 |
+| Kirby | 256 | 182 | 163 / 162 |
 | Captain Falcon | 319 | 200 | 151 |
 | Donkey Kong | 318 | 200 | 195 |
 | Fox | 306 | 193 | 175 |
 | Link | 338 | 207 | 141 |
-| Median of all 12 | 317 | 200 | 175 |
+| Median of all 12 | 319 | 200 | 171 |
 
 Mario's model in the screenshots above is 320 triangles.
+
+### Smash Remix fighters
+
+Measured from Smash Remix 2.0.1. Counts include the pieces shown by default (swords, shields...).
+
+??? note "Show the table"
+
+    | Fighter | High | Low | Skeleton |
+    |---|---|---|---|
+    | Banjo & Kazooie | 358 | 223 | 256 |
+    | Bowser | 368 | 213 | 268 |
+    | Classic Sonic | 329 | 209 | 139 |
+    | Conker | 366 | 366 | 167 |
+    | Crash | 333 | 219 | 228 |
+    | Dark Samus | 320 | 202 | 159 |
+    | Dragon King | 360 | 360 | - |
+    | Dr. Luigi | 352 | 352 | 197 |
+    | Dr. Mario | 375 | 221 | 197 |
+    | Ebisumaru | 314 | 314 | 151 |
+    | Falco | 346 | 218 | 187 |
+    | Ganondorf | 317 | 206 | 147 |
+    | Giga Bowser | 400 | 400 | 268 |
+    | Goemon | 316 | 203 | 173 |
+    | King Dedede | 351 | 223 | 194 |
+    | Lanky Kong | 329 | 217 | 159 |
+    | Lucas | 318 | 206 | 167 |
+    | Mad Piano | 131 | 131 | 164 |
+    | Marina | 345 | 209 | 127 |
+    | Marth | 354 | 215 | 161 |
+    | Metal Luigi | 320 | 320 | - |
+    | Mewtwo | 354 | 229 | 227 |
+    | Peach | 340 | 211 | 141 |
+    | Peppy | 325 | 325 | 161 |
+    | Roy | 351 | 202 | 161 |
+    | Sandbag | 92 | 92 | 68 |
+    | Sheik | 329 | 193 | 147 |
+    | Slippy | 348 | 348 | 159 |
+    | Sonic | 347 | 204 | 139 |
+    | Super Sonic | 355 | 355 | 139 |
+    | Wario | 357 | 214 | 201 |
+    | Wolf | 328 | 328 | 216 |
+    | Young Link | 359 | 206 | 145 |
+
+- J Mario, J Luigi and J Link match the originals.
+- Polygon fighters: 106 to 244 triangles, same model for high and low, no skeleton.
 
 ## Materials
 

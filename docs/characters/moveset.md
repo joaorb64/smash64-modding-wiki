@@ -25,6 +25,19 @@ Use the **[Moveset Editor](https://github.com/joaorb64/ssb64-moveset-file-editor
 2. Change the hitboxes, timing and events.
 3. Save over the same file.
 
+## Change the speed mid-move
+
+A frame speed command speeds up or slows down the rest of an animation. `XXXX` is the upper half of a float (`3F80` is 1x, `3FC0` is 1.5x).
+
+| Command | New speed applies |
+|---|---|
+| `D000XXXX` | From the next frame |
+| `DF00XXXX` | On the frame that runs it, like Ultimate's motion rate |
+
+## Custom hits
+
+`E0` gives a hitbox one of your own [damage types](damage-types.md).
+
 ## Use it in code
 
 The build adds each file to the character's `main.asm` scope. Reference one as `MovesetFile.<name>`:

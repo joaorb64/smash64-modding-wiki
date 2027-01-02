@@ -33,6 +33,18 @@ attributes:
 | `sounds` | Optional | Sound effects, played with `FGM.<NAME>` |
 | `name_images` | Optional | Your own PNGs instead of the generated name images |
 
+## Code, toggles and music
+
+*Optional.* Keep everything an item needs in its folder:
+
+| File | What it is |
+|---|---|
+| `global.asm` | Top-level code, outside the item's scope: patches, [damage types](../characters/damage-types.md) |
+| `css_toggles/<Toggle>.asm` | Character select menu items, as in `extra_toggles/css/` |
+| `music/<song>.yaml` + `.mid` or `.bin` | Songs, like a stage's `music/`, with `game:` and `game_name:` |
+
+Don't name any other file `<sub>/<sub>.asm`. The build reads that as an item part.
+
 ## Attributes
 
 | Field | Meaning |

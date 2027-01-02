@@ -32,6 +32,17 @@ Pose the bones and set keys like any Blender animation. Then [write the game fil
 - A new animation for an action the character doesn't have yet is saved as `animations/<action>.bin`
   and added to `main.asm` for you.
 
+## The first frame
+
+Most actions never draw frame 0, so the first pose you see in game is frame 1. This includes walking, dashing, turning and damage.
+
+The **N64 Animation** panel tells you when an animation is one of them. Click **Add Skipped First Frame** to fix it:
+
+- Every key moves one frame later, and the first pose is held at frame 0. The animation gets one frame longer.
+- With **Frame 0 = frame 1 on export** on, edits to the first pose are copied to frame 0. Turn it off to pose frame 0 yourself.
+
+Special moves depend on the character's code, so they aren't listed.
+
 ## Flags
 
 The **N64 Animation** panel shows the action's flags. They say which hidden joints the animation moves
